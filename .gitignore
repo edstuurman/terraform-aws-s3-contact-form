@@ -1,0 +1,20 @@
+# Local Terraform directories & lockfiles
+.terraform/
+.terraform.lock.hcl
+
+# Packaged Lambda deployment artifact
+.build/
+
+# Terraform state & lock files
+*.tfstate
+*.tfstate.*
+*.tflock
+
+# Variable files (may contain sensitive secrets)
+*.tfvars
+
+# Crash logs
+crash.log
+
+# macOS metadata
+.DS_Store
